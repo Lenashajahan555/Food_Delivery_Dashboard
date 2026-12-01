@@ -12,8 +12,8 @@ A Power BI dashboard built with Microsoft Fabric as part of my internship.
 
 ## Screenshots
 ![Overview](Screenshots/Overview.JPG)
-![Admin](Screenshots/admin.png)
-![Profile](Screenshots/profile.png)
+![Admin](Screenshots/Admin.JPG)
+![Profile](Screenshots/Profile.JPG)
 
 ## What I did
 1. Cleaned 5 Excel files (150K+ orders) with Dataflow Gen2
